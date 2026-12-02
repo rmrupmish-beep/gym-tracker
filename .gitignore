@@ -1,0 +1,17 @@
+node_modules
+dist
+*.log
+*.local
+.DS_Store
+
+# Test output
+test-results
+playwright-report
+.playwright-mcp
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# Never publish training data or secrets
+gym-backup-*.json
+.env*

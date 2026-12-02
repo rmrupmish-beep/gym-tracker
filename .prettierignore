@@ -1,0 +1,8 @@
+CLAUDE.md
+.claude
+.mcp.json
+.playwright-mcp
+dist
+test-results
+playwright-report
+package-lock.json
